@@ -11,11 +11,11 @@ import { ref } from 'vue'
 const items = ref<TimelineItem[]>([
   {
     date: 'Apr 2026',
-    title: '???',
-    description: 'Auf der Suche nach der nächsten Herausforderung',
+    title: 'S&P SCS Leipzig',
+    description: 'Full Stack Developer',
     icon: 'i-lucide-circle-question-mark',
     slot: 'link' as const,
-    link: 'https://www.htwk-leipzig.de',
+    link: 'https://www.sup-scs.de',
   },
   {
     date: 'Okt 2022 - Jan 2026',
