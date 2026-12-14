@@ -5,7 +5,7 @@
       <ProjectComponent
         title="TrackYourThings"
         ongoing
-        description="Ein persönliches Projekt, bei dem mithilfe einer Web-App verschiedene Dinge getrackt werden können. Die Anmeldung erfolgt über Passekeys (Webauthn)."
+        description="Ein persönliches Projekt, bei dem mithilfe einer Web-App verschiedene Dinge getrackt werden können. Die Anmeldung erfolgt über Passkeys (Webauthn)."
         :used-technologies="['C#', 'PostgreSQL', 'Vue.js', 'TailwindCSS', 'TypeScript']"
         github-link="https://github.com/elsinan/TrackYourThings"
         project-link="https://track-your-things.vercel.app/"
