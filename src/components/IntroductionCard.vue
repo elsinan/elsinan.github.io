@@ -11,11 +11,10 @@
         <span class="text-xl mb-3">Hallo, ich bin Sinan <span class="text-2xl">👋</span></span>
         <p>Willkommen auf meiner persönlichen GitHub Page!</p>
         <p>
-          Ich bin Masterstudent der Informatik aus Leipzig. Neben dem Studium und Werkstudentenjob
-          arbeite ich gerne an eigenen Projekten.
+          Ich bin Softwareentwickler aus Leipzig. Neben meiner Arbeit als Full Stack Entwickler arbeite ich gerne an eigenen Projekten.
         </p>
         <p>
-          Und wenn ich nicht gerade programmiere oder studiere, spiele ich in meiner Freizeit
+          Und wenn ich nicht gerade programmiere oder arbeite, spiele ich in meiner Freizeit
           leidenschaftlich gerne Basketball.
         </p>
         <p>Nutze gerne die Kontaktmöglichkeiten, um mit mir in Verbindung zu treten :)</p>
